@@ -47,5 +47,4 @@ students (1) ---- (many) enrollments (many) ---- (1) courses
 ## Learning objectives
 Understand how to design a relational database, retrieve meaningful information, enforce data integrity and safely modify records.
 
-## Verification status
-This is a generated starter project. The expected results are calculated from the seed data; it has not been executed against a live PostgreSQL server here. Run it locally, verify the output, and make your own changes before presenting it as hands-on work.
+
